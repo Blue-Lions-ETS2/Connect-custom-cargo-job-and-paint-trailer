@@ -1,0 +1,3 @@
+minimum_distance: 100
+maximum_distance: 5000
+prob_coef: 3.4

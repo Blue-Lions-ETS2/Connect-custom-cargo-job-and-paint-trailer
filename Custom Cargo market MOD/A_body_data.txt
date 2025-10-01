@@ -1,0 +1,16 @@
+SiiNunit
+{
+trailer_def : trailer_def.bluelions.eleValue
+{
+	trailer: trailer.eleValue
+	gross_trailer_weight_limit: 26260
+	chassis_mass: 6160
+	body_mass: 0
+	axles: 3
+	volume: 100.1
+	body_type: twelValue
+
+	mass_ratio[]: 1
+	
+}
+}
